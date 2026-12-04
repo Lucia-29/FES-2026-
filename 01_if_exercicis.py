@@ -280,3 +280,5 @@ elif n_usuaris >= 10 or incidencia:
     print("Prioritat alta. \n")
 else:
     print("Prioritat baixa. \n")
+
+print("\n FI DELS EXERCICIS \n")
