@@ -59,15 +59,30 @@ def sumar_tot(*args):
         suma += num
     return suma
 
-print (sumar_tot)
+print (sumar_tot(1,4,7,9))
 
 # Exercici 5: Taula de multiplicar
 # Crea una funció taula_multiplicar(numero, limit=10) que imprimeixi la taula de multiplicar
 # del número fins al límit indicat, fent servir range().
 
+print("\n EXERCICI 5:")
+
+def taula_multiplicacio (num, limit=10):
+    for num1 in range(0,limit+1):
+        print(f"{num} * {num1} = {num*num1}")
+
+taula_multiplicacio (6)
+taula_multiplicacio (8, 11)
 # Exercici 6: Informació amb **kwargs
 # Crea una funció mostrar_perfil(**kwargs) que imprimeixi cada parella clau: valor.
 # Crida-la amb les dades d'un estudiant (nom, edat, grau).
+
+print ("\n EXERCICI 6: ")
+def mostrar_perfil(**kwargs):
+    for clau, valor in kwargs.items():
+        print(f"{clau}:{valor}")
+
+mostrar_perfil(nom = "Lucia", edat = 20, grau ="2n")
 
 # Exercici 7: Reconvertir exercicis anteriors
 # Torna a l'exercici del factorial (while) i del màxim d'una llista (for)
