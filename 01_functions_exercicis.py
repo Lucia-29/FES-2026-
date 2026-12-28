@@ -88,15 +88,69 @@ mostrar_perfil(nom = "Lucia", edat = 20, grau ="2n")
 # Torna a l'exercici del factorial (while) i del màxim d'una llista (for)
 # i converteix-los en funcions que retornin el resultat.
 
+print ("\n EXERCICI 7: ")
+
+def factorial (num):
+    res = 1
+    comptador = 1
+    while comptador <= num:
+        res *= comptador
+        comptador += 1
+    return res
+
+def num_maxim (numeros):
+    valor_maxim = numeros[0]
+    for numero in numeros:
+        if numero > valor_maxim:
+            valor_maxim = numero
+    return valor_maxim
+
+print(factorial (3))
+print(f"El màxim és {num_maxim([15, 3, 43, 10, 20])}")
+
 # Exercici 8: Comptar vocals
 # Crea una funció comptar_vocals(text) que rebi una cadena de text i retorni quantes vocals
 # (a, e, i, o, u) conté. Ha de funcionar tant amb majúscules com amb minúscules.
+
+print ("\n EXERCICI 8:")
+def comptar_vocals (text):
+    vocals = "aeiouàèéíòóúïü"
+    comptador = 0
+    for lletra in text.lower():
+        if lletra in vocals:
+            comptador += 1
+    return comptador
+
+print (f"Hi han {comptar_vocals('Hi han x vocals en aquesta frase')} vocals en aquesta frase")
 
 # Exercici 9: Retorn múltiple (mínim i màxim)
 # Crea una funció minim_i_maxim(numeros) que rebi una llista de números i retorni tant el valor
 # mínim com el valor màxim alhora. Desempaqueta el resultat en dues variables.
 
+print ("\n EXERCICI 9: ")
+
+def minim_i_maxim (numeros):
+    min = numeros[0]
+    max = numeros[0]
+
+    for num in numeros:
+        if num < min:
+            min = num
+        elif num > max:
+            max = num
+    return max, min
+
+print (minim_i_maxim([1,2,3,12,1,0]))
+
 # Exercici 10: Palíndrom
 # Crea una funció es_palindrom(text) que retorni True si una paraula es llegeix igual d'esquerra a dreta
 # que de dreta a esquerra (ignorant majúscules i minúscules), i False en cas contrari.
+print ("\n EXERCICI 10: ")
 
+def es_palindrom (text):
+   text_net = text.lower()
+   return text_net == text_net[::-1]
+
+print (es_palindrom("Anna"))
+print (es_palindrom("cara"))
+            
