@@ -12,6 +12,11 @@
 x = 3.0
 y = 4.0
 # TODO: escriu les importacions i els càlculs.
+print("\n EXERCICI 1: ")
+import math as matematiques
+modul = matematiques.sqrt(x*x+y*y)
+print (f"El mòdul es: {modul}")
+
 
 # Exercici 2 - Bàsic. Conversions reutilitzables
 # Importa conversions amb l'àlies conv i utilitza les seves funcions.
@@ -22,6 +27,14 @@ y = 4.0
 temperatures = [-10.0, 0.0, 25.0]
 tensions_mv = [0, 3300, 5000]
 # TODO: obtén i mostra dues llistes amb les conversions.
+print("\n EXERCICI 2: ")
+import conversions as conv 
+for temperatura in temperatures:
+    print (conv.celsius_a_kelvin(temperatura))
+
+print ("\n \n")
+for milivolt in tensions_mv:  
+    print (conv.milivolts_a_volts(milivolt))
 
 # Exercici 3 - Intermedi. Resum d'una xarxa de sensors
 # Importa únicament mitjana del mòdul sensors.
