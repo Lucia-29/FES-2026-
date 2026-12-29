@@ -29,10 +29,11 @@ tensions_mv = [0, 3300, 5000]
 # TODO: obtén i mostra dues llistes amb les conversions.
 print("\n EXERCICI 2: ")
 import conversions as conv 
+print ("Temperatures en kelvins")
 for temperatura in temperatures:
     print (conv.celsius_a_kelvin(temperatura))
 
-print ("\n \n")
+print ("\n Volts: ")
 for milivolt in tensions_mv:  
     print (conv.milivolts_a_volts(milivolt))
 
@@ -43,6 +44,16 @@ for milivolt in tensions_mv:
 # El mòdul sensors ja defineix el tractament de la llista buida.
 dades = {"T1": [20.0, 22.0], "T2": [18.0], "T3": []}
 # TODO: reutilitza la funció importada per a cada sensor.
+print("\n EXERCICI 3: ")
+from sensors import mitjana
+
+mitjana_T1 = mitjana(dades["T1"])
+mitjana_T2 = mitjana(dades["T2"])
+mitjana_T3 = mitjana(dades["T3"])
+
+mitjana = {"T1" : mitjana_T1, "T2": mitjana_T2, "T3": mitjana_T3}
+print (mitjana)
+
 
 # Exercici 4 - Repte opcional. Un programa reutilitzable
 # Defineix informe_sensor(nom, lectures) que retorni un diccionari amb
