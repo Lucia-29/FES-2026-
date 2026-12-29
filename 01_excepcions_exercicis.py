@@ -11,6 +11,16 @@
 # Cas límit: '0' és una mesura vàlida.
 tensions = ["3.3", "avaria", "0"]
 # TODO: escriu el bucle i el tractament de ValueError.
+print ("\n EXERCICI 1: ")
+for text in tensions:
+    try:
+        tensions_float = float(text)
+    except ValueError:
+        print ("Tensió incorrecte")
+    else:
+        print (f"Conversió correcte: {tensions_float}")
+    finally:
+        print("fi de l'intent.")
 
 # Exercici 2 - Bàsic. Humitat amb contracte
 # Defineix validar_humitat(text) que retorni un float finit dins [0, 100].
